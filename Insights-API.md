@@ -1,4 +1,4 @@
-### Insights API
+# Insights API
 
 To get daily unique active thread counts
 
