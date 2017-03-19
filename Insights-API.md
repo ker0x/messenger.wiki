@@ -3,11 +3,11 @@
 To get daily unique active thread counts
 
 ```php
-$user = $messenger->insights()->threads();
+$threads = $messenger->insights()->threads();
 ```
 
 To get daily unique conversation counts broken down by user feedback actions
 
 ```php
-$user = $messenger->insights()->feedback();
+$feedback = $messenger->insights()->feedback();
 ```
