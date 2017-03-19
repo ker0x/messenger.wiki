@@ -1,4 +1,4 @@
-### User API
+# User API
 
 To retrieve user's informations
 
