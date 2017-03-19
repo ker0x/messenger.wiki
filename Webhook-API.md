@@ -1,4 +1,4 @@
-### Webhook API
+# Webhook API
 
 To be able to send messages to an user, you need to configure a webhook in your Facebook application. To do that, follow the instructions [here](https://developers.facebook.com/docs/messenger-platform/guides/setup). 
 
