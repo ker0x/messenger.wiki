@@ -1,6 +1,6 @@
-### Thread API
+# Thread API (Deprecated, @see [Profile API](https://github.com/ker0x/messenger/wiki/Profile-API/))
 
-#### Set a greeting message
+### Set a greeting message
 
 ```php
 use Kerox\Messenger\Model\ThreadSettings\Greeting;
@@ -10,7 +10,7 @@ $greeting = new Greeting('Timeless apparel for the masses.');
 $messenger->thread()->addSetting($greeting);
 ```
 
-#### Set a start button
+### Set a start button
 
 ```php
 use Kerox\Messenger\Model\ThreadSettings\StartButton;
@@ -20,7 +20,7 @@ $startButton = new StartButton('USER_DEFINED_PAYLOAD');
 $messenger->thread()->addSetting($startButton);
 ```
 
-#### Set a persistent menu
+### Set a persistent menu
 
 ```php
 use Kerox\Messenger\Model\Common\Buttons\Postback;
