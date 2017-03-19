@@ -1,4 +1,4 @@
-# Setup
+# Home
 
 First, you have to create a Messenger instance
 
