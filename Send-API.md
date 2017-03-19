@@ -1,12 +1,12 @@
-### Send API
+# Send API
 
-#### Send a simple message:
+### Send a simple message:
 
 ```php
 $messenger->send()->message(<USER_ID>, 'Hello world!');
 ```
 
-#### Send a message with quick replies:
+### Send a message with quick replies:
 
 ```php
 use Kerox\Messenger\Model\Message;
@@ -30,7 +30,7 @@ $message
 $messenger->send()->message(<USER_ID>, $message);
 ```
 
-#### Send a message with a receipt
+### Send a message with a receipt
 
 ```php
 use Kerox\Messenger\Model\Common\Address;
