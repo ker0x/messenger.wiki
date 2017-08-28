@@ -1,44 +1,23 @@
-# Thread API (Deprecated, @see [Profile API](https://github.com/ker0x/messenger/wiki/Profile-API/))
+# Thread API
 
-### Set a greeting message
+### Pass thrad control
 
 ```php
-use Kerox\Messenger\Model\ThreadSettings\Greeting;
+use Kerox\Messenger\Model\ThreadControl;
 
-$greeting = new Greeting('Timeless apparel for the masses.');
+$passThreadControl = new ThreadControl(1234567890, 1234567890);
+$passThreadControl->setMetadata('additional content that the caller wants to set');
 
-$messenger->thread()->addSetting($greeting);
+$messenger->thread()->pass($passThreadControl);
 ```
 
-### Set a start button
+### Take thread control
 
 ```php
-use Kerox\Messenger\Model\ThreadSettings\StartButton;
+use Kerox\Messenger\Model\ThreadControl;
 
-$startButton = new StartButton('USER_DEFINED_PAYLOAD');
+$takeThreadControl = new ThreadControl(1234567890);
+$takeThreadControl->setMetadata('additional content that the caller wants to set');
 
-$messenger->thread()->addSetting($startButton);
-```
-
-### Set a persistent menu
-
-```php
-use Kerox\Messenger\Model\Common\Buttons\Postback;
-use Kerox\Messenger\Model\Common\Buttons\WebUrl;
-use Kerox\Messenger\Model\ThreadSettings\Menu;
-
-$menu = new Menu([
-    new Postback('Help', 'DEVELOPER_DEFINED_PAYLOAD_FOR_HELP'),
-    new Postback('Start a New Order', 'DEVELOPER_DEFINED_PAYLOAD_FOR_START_ORDER'),
-    (new WebUrl('Checkout', 'http://petersapparel.parseapp.com/checkout'))->setWebviewHeightRatio(WebUrl::RATIO_TYPE_FULL)->setMessengerExtension(true),
-    new WebUrl('View Website', 'http://petersapparel.parseapp.com/'),
-]);
-
-$messenger->thread()->addSetting($menu);
-```
-
-#### Remove a setting
-
-```php
-$messenger->thread()->deleteSetting('call_to_actions', 'existing_thread');
+$messenger->thread()->take($takeThreadControl);
 ```
