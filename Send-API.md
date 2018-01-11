@@ -6,6 +6,12 @@
 $messenger->send()->message(<USER_ID>, 'Hello world!');
 ```
 
+### Sand an action
+
+```php
+$messenger->send()->action(<USER_ID>, Send::SENDER_ACTION_TYPING_ON);
+```
+
 ### Send a message with quick replies:
 
 ```php
