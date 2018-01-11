@@ -21,16 +21,16 @@ use Kerox\Messenger\Model\Message\QuickReply;
 $message = new Message('Pick a color:');
 $message
     ->setQuickReplies([
-        QuickReply::create('text')
+        QuickReply::create(QuickReply::CONTENT_TYPE_TEXT)
             ->setTitle('Red')
             ->setPayload('DEVELOPER_DEFINED_PAYLOAD_FOR_PICKING_RED')
             ->setImageUrl('http://petersfantastichats.com/img/red.png'),
-        QuickReply::create('text')
+        QuickReply::create(QuickReply::CONTENT_TYPE_TEXT)
             ->setTitle('Green')
             ->setPayload('DEVELOPER_DEFINED_PAYLOAD_FOR_PICKING_GREEN')
             ->setImageUrl('http://petersfantastichats.com/img/green.png')
     ])
-    ->addQuickReply(QuickReply::create('location'))
+    ->addQuickReply(QuickReply::create(QuickReply::CONTENT_TYPE_LOCATION))
     ->setMetadata('some metadata');
     
 $messenger->send()->message(<USER_ID>, $message);
