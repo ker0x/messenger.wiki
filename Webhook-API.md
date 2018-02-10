@@ -24,7 +24,7 @@ if (!$messenger->webhook()->isValidCallback()) {
 
 $events = $messenger->webhook()->getCallbackEvents();
 foreach ($events as $event) {
-    if ($event instance of MessageEvent) {
+    if ($event instanceof MessageEvent) {
         $message = $event->getMessage();
         
         echo $message->getMessageId();
@@ -43,7 +43,7 @@ foreach ($events as $event) {
         }
     }
     
-    if ($event instance PostbackEvent) {
+    if ($event instanceof PostbackEvent) {
         $postback = $event->getPostback();
         
         echo $postback->getPayload();
