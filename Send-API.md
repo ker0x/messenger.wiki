@@ -6,7 +6,7 @@
 $messenger->send()->message(<USER_ID>, 'Hello world!');
 ```
 
-### Sand an action
+### Send an action
 
 ```php
 $messenger->send()->action(<USER_ID>, Send::SENDER_ACTION_TYPING_ON);
@@ -34,6 +34,23 @@ $message
     ->setMetadata('some metadata');
     
 $messenger->send()->message(<USER_ID>, $message);
+```
+
+### Send a message with buttons
+
+```php
+use Kerox\Messenger\Model\Common\Button\PhoneNumber;
+use Kerox\Messenger\Model\Common\Button\Postback;
+use Kerox\Messenger\Model\Common\Button\WebUrl;
+use Kerox\Messenger\Model\Message\Attachment\Template\ButtonTemplate;
+
+$buttons = ButtonTemplate::create('Hello World', [
+    PhoneNumber::create('Contact Info', 'CONTACT_INFO_PAYLOAD'),
+    Postback::create('Pay Bill', 'PAYBILL_PAYLOAD'),
+    WebUrl::create('Example', 'http://example.com'),
+]);
+
+$messenger->send()->message(<USER_ID>, $buttons);
 ```
 
 ### Send a message with a receipt
