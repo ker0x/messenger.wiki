@@ -1,5 +1,14 @@
 # Send API
 
+* [Send a simple message](https://github.com/ker0x/messenger/wiki/Send-API#send-a-simple-message)
+* [Send an action](https://github.com/ker0x/messenger/wiki/Send-API#send-an-action)
+* [Send a message with quick replies](https://github.com/ker0x/messenger/wiki/Send-API#send-a-message-with-quick-replies)
+* [Send a message with buttons](https://github.com/ker0x/messenger/wiki/Send-API#send-a-message-with-buttons)
+* [Send a message with a receipt](https://github.com/ker0x/messenger/wiki/Send-API#send-a-message-with-a-receipt)
+* [Send a message with an Airline Boarding Pass](https://github.com/ker0x/messenger/wiki/Send-API#send-a-message-with-an-airline-boarding-pass)
+* [Send a message with an Airline Checkin](https://github.com/ker0x/messenger/wiki/Send-API#send-a-message-with-an-airline-checkin)
+* [Send a message with an Airline Itinerary](https://github.com/ker0x/messenger/wiki/Send-API#send-a-message-with-an-airline-itinerary)
+
 ### Send a simple message:
 
 ```php
