@@ -69,6 +69,7 @@ $messenger->send()->message(<USER_ID>, $buttons);
 ### Send a message with a receipt
 
 ```php
+use Kerox\Messenger\Api\Send;
 use Kerox\Messenger\Model\Common\Address;
 use Kerox\Messenger\Model\Message\Attachment\Template\Element\ReceiptElement;
 use Kerox\Messenger\Model\Message\Attachment\Template\Receipt\Adjustment;
