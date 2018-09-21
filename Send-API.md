@@ -9,6 +9,10 @@
 * [Send a message with an Airline Checkin](https://github.com/ker0x/messenger/wiki/Send-API#send-a-message-with-an-airline-checkin)
 * [Send a message with an Airline Itinerary](https://github.com/ker0x/messenger/wiki/Send-API#send-a-message-with-an-airline-itinerary)
 
+
+***
+
+
 ### Send a simple message:
 
 ```php
