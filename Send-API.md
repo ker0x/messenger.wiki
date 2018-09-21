@@ -102,7 +102,11 @@ $receipt = ReceiptTemplate::create('Stephane Crozatier', '12345678902', 'USD', '
         Adjustment::create()->setName('$10 Off Coupon')->setAmount(10),
     ]);
             
-$messenger->send()->message(<USER_ID>, $receipt);
+$messenger->send()->message(<USER_ID>, $receipt, [
+    'messaging_type' => SendInterface::MESSAGING_TYPE_RESPONSE,
+    'notification_type' => SendInterface::NOTIFICATION_TYPE_REGULAR,
+    'tag' => SendInterface::TAG_ACCOUNT_UPDATE
+]);
 ```
 
 ### Send a message with an Airline Boarding Pass
