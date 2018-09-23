@@ -1,5 +1,3 @@
-# Home
-
 ## Start
 
 First, you have to create a Messenger instance
