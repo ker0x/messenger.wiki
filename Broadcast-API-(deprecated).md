@@ -1,4 +1,6 @@
-# Broadcast API
+# Broadcast API (deprecated)
+
+_**Deprecated since version 3.2.0 and will be removed in version 4.0.0.**_
 
 To create a broadcast message
 
