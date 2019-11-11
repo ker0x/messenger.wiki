@@ -18,4 +18,4 @@ use Kerox\Messenger\Messenger;
 $messenger = new Messenger($appSecret, $verifyToken, $pageToken, 'v2.11');
 ```
 
-By default, version `v3.1` is used
+By default, version `v3.3` is used
