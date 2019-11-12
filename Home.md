@@ -15,7 +15,7 @@ If necessary, you can specify which version of the API to use by passing the ver
 ```php
 use Kerox\Messenger\Messenger;
 
-$messenger = new Messenger($appSecret, $verifyToken, $pageToken, 'v2.11');
+$messenger = new Messenger($appSecret, $verifyToken, $pageToken, 'v3.0');
 ```
 
-By default, version `v3.3` is used
+By default, version `v5.0` is used
